@@ -5,9 +5,6 @@ let taskList;
 let addTaskButton;
 
 window.addEventListener('load', () => {
-    sessionStorage.removeItem('access_token');
-    sessionStorage.removeItem('user_id');
-    sessionStorage.removeItem('username');
 
     taskList = document.querySelector('#task-list');
     addTaskButton = document.querySelector('#add-task');
