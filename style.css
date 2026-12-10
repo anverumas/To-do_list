@@ -1,3 +1,44 @@
-li.ant-list-item[data-template] {
-  display: none;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    box-sizing: border-box;
+}
+
+.app {
+    width: min(760px, calc(100% - 32px));
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.task-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.task-content .ant-input {
+    max-width: 420px;
+}
+
+.delete-task {
+    flex-shrink: 0;
 }
