@@ -1,3 +1,102 @@
-li.ant-list-item[data-template] {
-  display: none;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    box-sizing: border-box;
+}
+
+.app {
+    width: min(760px, calc(100% - 32px));
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.auth-card {
+    border: 1px solid #d9d9d9;
+    padding: 20px;
+    border-radius: 2px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.auth-card input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+.auth-card button {
+    margin-top: 4px;
+}
+
+.error {
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ffa39e;
+    background: #fff1f0;
+    color: #cf1322;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+#user-info {
+    color: #666;
+}
+
+.task-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.task-content .ant-input {
+    max-width: 420px;
+}
+
+.delete-task {
+    flex-shrink: 0;
+}
+
+@media (max-width: 650px) {
+    .auth-grid {
+        grid-template-columns: 1fr;
+    }
 }
